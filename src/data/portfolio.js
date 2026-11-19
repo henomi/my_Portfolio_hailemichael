@@ -3,7 +3,7 @@ export const profile = {
   name: 'Hailemichael Tamirat',
   role: 'Junior Software Developer',
   intro:
-    'I build React interfaces and I am growing into full-stack development with Python. I am looking for an internship or junior role where I can ship real features and learn from a team.',
+    'I build Nextjs and React interfaces and I am growing into full-stack development with go(golang). I am looking for an internship or junior role where I can ship real features and learn from a team.',
   email: 'hailemichaeltamirat21@gmail.com',
   location: 'Addis Ababa, Ethiopia', 
   github: 'https://github.com/henomi', 
@@ -19,8 +19,8 @@ export const now = [
 ]
 
 export const about = [
-  'I am a software developer who enjoys turning an idea into a screen someone can actually use. My strongest side today is the frontend: component-based UIs with React, styled with Tailwind CSS.', // EDIT
-  'I am now learning the other half of the stack. My plan is a Python backend feeding a React frontend, so I can own a feature from the database to the button.', // EDIT
+  'I am a software developer who enjoys turning an idea into a screen someone can actually use. My strongest side today is the frontend: component-based UIs with NextJs and React styled with Tailwind CSS.', // EDIT
+  'I am now learning the other half of the stack. My plan is a golang backend feeding a React frontend, so I can own a feature from the database to the button.', // EDIT
   'I learn by building complete projects, and I like working with people who give honest code review.', // EDIT
 ]
 
@@ -31,7 +31,7 @@ export const skills = [
   },
   {
     group: 'Learning now',
-    items: ['golang(go)', 'nodejs', 'Databases', 'Full-stack architecture'],
+    items: ['go(golang)', 'nodejs', 'Databases', 'Full-stack architecture'],
   },
 ]
 
@@ -46,7 +46,7 @@ export const projects = [
       'A Nextjs frontend for a restaurant. Customers browse the menu, add dishes to a cart and place an order, Track order, with Admin Dashboard to manage dishes and orders.',
     highlights: [
       'Menu data loaded from a backend API instead of local JSON',
-      'Cart and ordering flow, not just a read-only menu',
+      'Cart and ordering flow, not just a read only menu',
       'Tracking Map',
     ],
     stack: ['Nextjs', 'Tailwind CSS', 'REST API'],
