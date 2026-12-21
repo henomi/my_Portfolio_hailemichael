@@ -11,35 +11,55 @@ function EateryVisual() {
   )
 }
 
-function EmsVisual() {
-  const rows = [
-    ['FB', 'Fkr B.', 'Designer'],
-    ['DK', 'Daniel K.', 'Developer'],
-    ['SM', 'Selam M.', 'HR'],
+function ServiceOpsVisual() {
+  const workOrders = [
+    ['WO-1042', 'HVAC maintenance', 'Assigned'],
+    ['WO-1043', 'Lift inspection', 'In progress'],
+    ['WO-1044', 'Generator repair', 'Scheduled'],
   ]
   return (
-    <div className="w-64 rounded-xl border border-line bg-bg p-3 shadow-lg shadow-black/10">
-      <div className="flex items-center justify-between">
-        <span className="font-display text-sm font-bold">Employees</span>
-        <span className="rounded-md bg-accent px-2 py-1 text-[11px] font-medium text-on-accent">+ Add</span>
+    <div className="w-64 overflow-hidden rounded-xl border border-line bg-bg shadow-lg shadow-black/10">
+      <div className="flex items-center gap-1.5 border-b border-line px-3 py-2">
+        <span className="h-2 w-2 rounded-full bg-accent" />
+        <span className="text-[10px] font-semibold text-muted">Simbatech ServiceOps</span>
       </div>
-      <div className="mt-3 rounded-md border border-line px-2 py-1.5 text-[11px] text-muted">Search employees</div>
+      <div className="p-3">
+      <div className="flex items-center justify-between">
+          <span className="font-display text-sm font-bold">Work orders</span>
+          <span className="rounded-md bg-accent px-2 py-1 text-[11px] font-medium text-on-accent">+ New</span>
+      </div>
+        <div className="mt-3 grid grid-cols-3 gap-2">
+          <div className="rounded-md border border-line p-2">
+            <p className="text-[9px] text-muted">Open</p>
+            <p className="mt-1 text-sm font-bold">18</p>
+          </div>
+          <div className="rounded-md border border-line p-2">
+            <p className="text-[9px] text-muted">Active</p>
+            <p className="mt-1 text-sm font-bold">7</p>
+          </div>
+          <div className="rounded-md border border-line p-2">
+            <p className="text-[9px] text-muted">SLA</p>
+            <p className="mt-1 text-sm font-bold text-accent">96%</p>
+          </div>
+        </div>
       <ul className="mt-2 divide-y divide-line text-xs">
-        {rows.map(([initials, name, role]) => (
-          <li key={name} className="flex items-center gap-2 py-2">
-            <span className="grid h-6 w-6 place-items-center rounded-full bg-surface text-[10px] font-medium text-accent">
-              {initials}
-            </span>
-            <span className="flex-1 font-medium">{name}</span>
-            <span className="text-muted">{role}</span>
+          {workOrders.map(([id, task, status]) => (
+            <li key={id} className="flex items-center gap-2 py-2">
+              <span className="h-6 w-1 rounded-full bg-accent/70" />
+              <span className="flex-1">
+                <span className="block font-medium">{task}</span>
+                <span className="text-[9px] text-muted">{id}</span>
+              </span>
+              <span className="text-[9px] text-muted">{status}</span>
           </li>
         ))}
       </ul>
+      </div>
     </div>
   )
 }
 
-const visuals = { eatery: EateryVisual, ems: EmsVisual }
+const visuals = { eatery: EateryVisual, serviceOps: ServiceOpsVisual }
 
 function LinkButton({ href, children }) {
   if (!href) return null

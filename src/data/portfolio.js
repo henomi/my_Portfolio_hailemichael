@@ -27,7 +27,7 @@ export const about = [
 export const skills = [
   {
     group: 'Comfortable with',
-    items: ['Nextjs', 'React', 'JavaScript', 'HTML & CSS', 'Tailwind CSS','REST APIs', 'Git & GitHub'],
+    items: ['Nextjs', 'React', 'JavaScript', 'HTML & CSS', 'Tailwind CSS','REST APIs','Go(golang)','PostgreSQL','MySQL', 'Docker','Git & GitHub'],
   },
   {
     group: 'Learning now',
@@ -54,19 +54,19 @@ export const projects = [
     live: 'https://ibt-canada-projects-als7.vercel.app/',
   },
   {
-    id: 'employee-management-system',
-    title: 'Employee Management System',
-    kind: 'Staff records application',
-    visual: 'ems',
+    id: 'Multi-Tenant-Field-Service-And-Maintenance-management-system',
+    title: 'Multi-Tenant Field Service & Maintenance',
+    kind: 'Field service operations platform',
+    visual: 'serviceOps',
     summary:
-      'An application for keeping employee records in one place. Add new staff, update their details and find anyone quickly.', // EDIT
+      'A multi-tenant field service and maintenance platform for managing customer requests, work orders, technicians, assets, service schedules and maintenance operations.',
     highlights: [
-      'Create, view, edit and delete employee records', 
-      'Search and filter the employee list', 
-      'Form validation so bad data never reaches the database',
+      'Tenant-isolated operations for customers, assets and service teams',
+      'Work order dispatch, technician assignment and maintenance scheduling',
+      'SLA tracking and operational dashboards for field service workflows',
     ],
-    stack: ['HTML','CSS','JavaScript', 'PHP', 'MySql'],
-    repo: '', 
-    live: '',
+    stack: ['React','TypeScript','Tailwind CSS','Golang', 'PostgreSQL'],
+    repo: 'https://github.com/henomi/simbatech_serviceOps', 
+    live: 'https://simbatech-service-ops.vercel.app/',
   },
 ]
