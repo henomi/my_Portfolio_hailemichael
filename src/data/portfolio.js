@@ -1,9 +1,10 @@
 
 export const profile = {
   name: 'Hailemichael Tamirat',
-  role: 'Junior Software Developer',
-  intro:
-    'I build Nextjs and React interfaces and I am growing into full-stack development with go(golang). I am looking for an internship or junior role where I can ship real features and learn from a team.',
+  role: 'Junior Full-Stack Developer',
+  intro:[
+    'Building modern web applications with React, Next.js, and Go. I develop responsive user interfaces and backend services, working with PostgreSQL, REST APIs, and modern development tools. Currently seeking internship and junior developer opportunities.'
+  ],
   email: 'hailemichaeltamirat21@gmail.com',
   location: 'Addis Ababa, Ethiopia', 
   github: 'https://github.com/henomi', 
@@ -13,21 +14,23 @@ export const profile = {
 }
 
 export const now = [
-  { label: 'Building', value: 'Adis Eatery, a restaurant menu and ordering app' },
-  { label: 'Learning', value: 'Python backends and REST APIs to go with my React frontend skills' },
+  { label: 'Building', value: 'Adis Eatery, a restaurant menu and ordering app & Multi-Tenant Field Service & Maintenance management system, for companies to streamline their operations' },
+  { label: 'Learning', value: 'Advanced Go (Golang) concepts and backend architecture, ci/cd pipelines, software architecture' },
   { label: 'Looking for', value: 'Internships and junior developer roles' },
 ]
 
 export const about = [
-  'I am a software developer who enjoys turning an idea into a screen someone can actually use. My strongest side today is the frontend: component-based UIs with NextJs and React styled with Tailwind CSS.', // EDIT
-  'I am now learning the other half of the stack. My plan is a golang backend feeding a React frontend, so I can own a feature from the database to the button.', // EDIT
-  'I learn by building complete projects, and I like working with people who give honest code review.', // EDIT
+  'I\'m a software developer passionate about building useful, user-friendly web applications.',
+  'My core stack includes React, Next.js, TypeScript, and Tailwind CSS. I also work with Go (Golang), PostgreSQL, and REST APIs to build full-stack applications.',
+  'I use Git, GitHub, Docker, and Docker Compose in my development workflow.',
+  'I enjoy learning by building real projects, solving practical problems, and turning ideas into working software. I\'m looking forward to contributing to a development team and growing as an engineer.',
+  'My goal is to grow into a well rounded full-stack software engineer who can contribute across the entire application development process.'
 ]
 
 export const skills = [
   {
     group: 'Comfortable with',
-    items: ['Nextjs', 'React', 'JavaScript', 'HTML & CSS', 'Tailwind CSS','REST APIs','Go(golang)','PostgreSQL','MySQL', 'Docker','Git & GitHub'],
+    items: ['Nextjs', 'React','TypeScript', 'JavaScript', 'HTML & CSS', 'Tailwind CSS','REST APIs','Go(golang)','PostgreSQL','MySQL', 'Docker','Git & GitHub'],
   },
   {
     group: 'Learning now',
