@@ -9,8 +9,8 @@ export const profile = {
   location: 'Addis Ababa, Ethiopia', 
   github: 'https://github.com/henomi', 
   linkedin: 'https://www.linkedin.com/in/hailemichael-tamirat-5a7836372', 
-  cvUrl: '/Hailemichael Tamirat_CV.pdf',
-  cvFileName: 'Hailemichael Tamirat-CV.pdf',
+  cvUrl: '/Hailemichael_Tamirat_CV.pdf',
+  cvFileName: 'Hailemichael_Tamirat_CV.pdf',
 }
 
 export const now = [
